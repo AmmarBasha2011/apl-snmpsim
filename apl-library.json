@@ -1,0 +1,20 @@
+{
+  "name": "snmpsim",
+  "package": "snmpsim",
+  "version": "1.0.0",
+  "title": "مكتبة snmpsim — مكتبة snmpsim للغة APL للغة APL",
+  "description": "مكتبة snmpsim للغة APL. كلمات عربية للغة APL تلف حزمة snmpsim.",
+  "entry": "snmpsim_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "snmpsim"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "snmpsim"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-snmpsim"
+}
